@@ -3,6 +3,7 @@ This app implements the invite tracking and votes webhook of different botlists 
 - [Top.gg](https://top.gg/)
 - [VoidBots](https://voidbots.net/)
 - [BladeList.gg](https://bladelist.gg/)
+- [FatesList](https://fateslist.xyz)
 
 
 First in your `command prompt` run
