@@ -4,6 +4,9 @@ This app implements the invite tracking and votes webhook of different botlists 
 - [VoidBots](https://voidbots.net/)
 - [BladeList.gg](https://bladelist.gg/)
 - [FatesList](https://fateslist.xyz)
+- [BotsForDiscord](https://discords.com/bots/)
+- [Discord Boats](https://discord.boats/)
+- [Infinity Bot List](https://infinitybotlist.com/)
 
 
 First in your `command prompt` run
