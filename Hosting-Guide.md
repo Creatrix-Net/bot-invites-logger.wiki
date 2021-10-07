@@ -1,4 +1,4 @@
-### This app implements the invite tracking and votes webhook of different botlists :)
+This app implements the invite tracking and votes webhook of different botlists :)
 #### List of supported `BotLists`
 - [Top.gg](https://top.gg/)
 - [VoidBots](https://voidbots.net/)
